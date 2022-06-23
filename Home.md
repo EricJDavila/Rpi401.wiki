@@ -22,7 +22,20 @@ La forma más fácil de manejar, instalar, mejorar a una nueva versión y remove
 
 #### Manteniendo actualizado a la fecha el Sistema Operativo
 APT mantiene una lista de los códigos fuentes de software en el Raspberry Pi en un archivo en /etc/apt/sources.list. Antes de instalar el software, se debería actualizar la lista de paquetes con **apt update**. Para hacer esto, se abre una ventana Terminal y se escribe:
+
 `sudo apt update`
 
 Después, se mejora a las nuevas versiones (**upgrade**) de todos los paquetes instalados a las últimas versiones con el siguiente comando:
+
 `sudo apt full-upgrade`
+
+Note que `full-upgrade` es usado en preferencia a un simple `upgrade`, ya que el recoge los cambios de dependencias que se puedan haber hecho entre los paquetes.
+
+El kernel y el firmware del Raspberry Pi son instalados como un paquete Debian y se actualizan el mismo procedimiento descrito anteriormente. Estos paquetes no son actualizados muy frecuentemente y solo se actualizados después de unas pruebas extensas.
+
+Cuando se mueve una tarjeta SD existente a un nuevo modelo Raspberry Pi, se puede necesitar actualizar primero el kernel y el firmware usando el anterior procedimiento.
+
+### Corriendo fuera de espacio
+Cuando se corre `sudo apt full-upgrade`, se mostrará el volumen de datos que será descargado y el espacio que se tomará en la tarjeta SD. 
+
+Es valioso chequear con `df -h` que se cuenta con el suficiente espacio de disco libre, ya que desafortunadamente `apt` no hace esto por Usted. También, esté atento a que los archivos de los paquetes descargados (archivos `.deb`) son mantenidos en `/var/cache/apt/archives`. Estos archivos se pueden remover para liberar espacio con `sudo apt clean`(o `sudo apt-get clean` en las versiones más viejas de apt).  
