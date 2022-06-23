@@ -19,3 +19,5 @@ Es importante mantener actualizado el Raspberry Pi, por razones de seguridad, de
 
 ### Usando el paquete APT
 La forma más fácil de manejar, instalar, mejorar a una nueva versión y remover software es usar el paquete APT (Herramienta de Empaquetamiento Avanzado) de Debian. Para actualizar el software de Raspberry Pi OS, se puede usar la herramienta **apt** desde una ventana de Terminal.
+
+#### Manteniendo actualizado a la fecha el Sistema Operativo
