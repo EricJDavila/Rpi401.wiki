@@ -14,6 +14,8 @@ El Raspberry Pi OS es un sistema operativo gratis, basado en la distribución Li
 
 El Raspberry Pi OS está bajo desarrollo activo, con un énfasis en la mejora de la estabilidad y el desempeño de muchos de los paquetes Debian que son posibles trabajar en el Raspberry Pi. 
 
+### Actualizando y Mejorando el Raspberry Pi OS
+Es importante mantener actualizado el Raspberry Pi, por razones de seguridad, de desempeño y para estar libres de fallas ("bugs").
 
-
-
+### Usando el paquete APT
+La forma más fácil de manejar, instalar, mejorar a una nueva versión y remover software es usar el paquete APT (Herramienta de Empaquetamiento Avanzado) de Debian. Para actualizar el software de Raspberry Pi OS, se puede usar la herramienta **apt** desde una ventana de Terminal.
