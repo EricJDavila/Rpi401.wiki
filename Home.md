@@ -35,7 +35,12 @@ El kernel y el firmware del Raspberry Pi son instalados como un paquete Debian y
 
 Cuando se mueve una tarjeta SD existente a un nuevo modelo Raspberry Pi, se puede necesitar actualizar primero el kernel y el firmware usando el anterior procedimiento.
 
-### Corriendo fuera de espacio
+#### Corriendo fuera de espacio
 Cuando se corre `sudo apt full-upgrade`, se mostrará el volumen de datos que será descargado y el espacio que se tomará en la tarjeta SD. 
 
 Es valioso chequear con `df -h` que se cuenta con el suficiente espacio de disco libre, ya que desafortunadamente `apt` no hace esto por Usted. También, esté atento a que los archivos de los paquetes descargados (archivos `.deb`) son mantenidos en `/var/cache/apt/archives`. Estos archivos se pueden remover para liberar espacio con `sudo apt clean`(o `sudo apt-get clean` en las versiones más viejas de apt).  
+
+#### Mejorando (**upgrading**) versiones anteriores del Sistema Operativo
+El mejoramiento  de una imagen es posible, pero no está garantizado que trabaje en cada circunstancia y no se recomienda. Si desea tratar de mejorar la versión de su sistema operativo, se sugiere fuertemente hacer una copia de respaldo primero.
+
+La última versión de Raspberry Pi OS está basado en la distribución Linux **Debian Bullseye**. Las versiones anteriores estaban basadas en las distribuciones Linux **Buster**.
