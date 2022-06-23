@@ -43,4 +43,13 @@ Es valioso chequear con `df -h` que se cuenta con el suficiente espacio de disco
 #### Mejorando (**upgrading**) versiones anteriores del Sistema Operativo
 El mejoramiento  de una imagen es posible, pero no está garantizado que trabaje en cada circunstancia y no se recomienda. Si desea tratar de mejorar la versión de su sistema operativo, se sugiere fuertemente hacer una copia de respaldo primero.
 
-La última versión de Raspberry Pi OS está basado en la distribución Linux **Debian Bullseye**. Las versiones anteriores estaban basadas en las distribuciones Linux **Buster**.
+La última versión de Raspberry Pi OS está basado en la distribución Linux **Debian Bullseye**. Las versiones anteriores estaban basadas en las distribución Linux **Buster**.
+
+#### Buscando software
+Se pueden buscar los archivos para un paquete con una palabra clave dada con ´apt-cache search´:
+
+´
+apt-cache search locomotive
+sl - Correct you if you type ´sl' by mistake
+´
+
