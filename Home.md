@@ -46,10 +46,10 @@ El mejoramiento  de una imagen es posible, pero no está garantizado que trabaje
 La última versión de Raspberry Pi OS está basado en la distribución Linux **Debian Bullseye**. Las versiones anteriores estaban basadas en las distribución Linux **Buster**.
 
 #### Buscando software
-Se pueden buscar los archivos para un paquete con una palabra clave dada con ´apt-cache search´:
+Se pueden buscar los archivos para un paquete con una palabra clave dada con `apt-cache search`:
 
-´
+`
 apt-cache search locomotive
 sl - Correct you if you type ´sl' by mistake
-´
+`
 
