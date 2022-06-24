@@ -50,6 +50,7 @@ Se pueden buscar los archivos para un paquete con una palabra clave dada con `ap
 
 `
 apt-cache search locomotive
+
 sl - Correct you if you type ´sl' by mistake
 `
 
