@@ -86,9 +86,20 @@ Las versiones de software de pre-lanzamiento no están garantizados que trabajen
 Las versiones anteriores, basados en la distribución Buster, utilizaban la aplicación **OMXPlayer**. La nueva versión basada en Bullseye, usa la alternativa recomendada **VLC**.
 
 ## Python
-Python es un poderoso lenguaje de progremación que es fácil de leer y de escribir y, con el Raspberry Pi, nos permite conectar nuestro proyecto al mundo real.
+Python es un poderoso lenguaje de programación que es fácil de leer y de escribir y, con el Raspberry Pi, nos permite conectar nuestro proyecto al mundo real.
 
+### Thonny
+La introducción más fácil a Python es a través de **Thonny**, un ambiente de desarrollo de Python 3.Se puede abrir Thonny del menú de aplicaciones del escritorio.
 
+Thonny le ofrece un ambiente REPL(Read-Evaluate-Print-Loop), en el cual Usted puede entrar comandos Python. Como es un ambiente REPL, se puede obtener la salida de los comandos impresos en la pantalla sin tener que usar **print**. En la aplicación Thonny,la aplicación REPL es llamada la **ventana Shell**.
+
+Se pueden usar variables si se necesitan, pero también se puede usar como una calculadora. Por ejemplo:
+
+`>>> 1 + 2`
+`3`
+`>>> nombre = "Sara"`
+`>>> "Hola " + nombre`
+`'Hola Sara'`
  
 
 
