@@ -49,5 +49,49 @@ La última versión de Raspberry Pi OS está basado en la distribución Linux **
 Se pueden buscar los archivos para un paquete con una palabra clave dada con `apt-cache search`:
 
 `apt-cache search locomotive`
+
 `sl - Correct you if you type ´sl' by mistake`
+
+Se puede ver más información acerca de un paquete antes de instalarlo con `apt-cache show`.
+
+`apt-cache show sl`
+
+#### Instalando un paquete con APT
+
+`sudo apt install tree`
+
+Cuando se escribe este comando, el sistema le informa al usuario cuanto espacio en el disco duro tomará el paquete y solicita la confirmación de instalación del paquete. Entrando Y o Enter, permitirá que ocurra la instalación. ESto puede ser pasado por alto ("bypassed") añadiendo la bandera -y al comando.
+
+`sudo apt install tree -y`
+
+#### Desinstalando un paquete con APT
+Se puede desinstalar unn paquete con `apt remove`.
+
+`sudo apt remove tree`
+
+El usuario es requerido a confirmar la remoción. De nuevo, esto se puede pasar por alto con la bandera -y en el comando.
+
+Se puede escoger remover el paquete con sus archivos de configuración asociados, con `apt purge`.
+
+`sudo apt purge tree`
+
+### Usando rpi-update
+`rpi-update` es una aplicación de línea de comando que actualizará el kernel de su Raspberry Pi OS y el firmware de VideoCore a las últimas versiones de pre-lanzamiento.
+
+Las versiones de software de pre-lanzamiento no están garantizados que trabajen. No se deberían usar a menos que sea recomendado por los ingenieros de Raspberry.
+
+#### Qué hace?
+
+## Reproduciendo Audio y Video
+Las versiones anteriores, basados en la distribución Buster, utilizaban la aplicación **OMXPlayer**. La nueva versión basada en Bullseye, usa la alternativa recomendada **VLC**.
+
+## Python
+Python es un poderoso lenguaje de progremación que es fácil de leer y de escribir y, con el Raspberry Pi, nos permite conectar nuestro proyecto al mundo real.
+
+
+ 
+
+
+
+
 
