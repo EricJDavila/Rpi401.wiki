@@ -96,9 +96,13 @@ Thonny le ofrece un ambiente REPL(Read-Evaluate-Print-Loop), en el cual Usted pu
 Se pueden usar variables si se necesitan, pero también se puede usar como una calculadora. Por ejemplo:
 
 `>>> 1 + 2`
+
 `3`
+
 `>>> nombre = "Sara"`
+
 `>>> "Hola " + nombre`
+
 `'Hola Sara'`
  
 
