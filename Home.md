@@ -48,9 +48,7 @@ La última versión de Raspberry Pi OS está basado en la distribución Linux **
 #### Buscando software
 Se pueden buscar los archivos para un paquete con una palabra clave dada con `apt-cache search`:
 
-`
-apt-cache search locomotive
+`apt-cache search locomotive`
 
-sl - Correct you if you type ´sl' by mistake
-`
+`sl - Correct you if you type ´sl' by mistake`
 
