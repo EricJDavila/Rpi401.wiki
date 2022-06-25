@@ -105,6 +105,41 @@ Se pueden usar variables si se necesitan, pero también se puede usar como una c
 
 `'Hola Sara'`
  
+### Uso básico de Python
+El programa de Hola mundo en Python es el siguiente:
+
+`print("Hola mundo")`
+
+Tan simple como eso.
+
+Para tener acceso al programa Python se escribe `python` en una pantalla Terminal.
+
+#### Indentación
+Algunos lenguajes usan llaves ({}) para envolver alrededor de las líneas de código que deben permanecer juntas, y dejan al escritor la tarea que estas líneas aparezcan visualmente anidadas. Sin embargo, Python no usa las llaves sino que requiere de la indentación para establecer el anidamiento. Por ejemplo, un lazo `for` se escribe en Python así:
+
+`for i in range(10):`
+
+`   print("Hola")`
+
+La indentación es aquí necesaria. Una segunda línea indentada debería ser parte del lazo, y una segunda línea no indentada debería estar fuera del lazo. Por ejemplo:
+
+`for i in range(2):`
+`   print("A")`
+`   print("B")`
+
+Este programa debería imprimir dos veces A, B. Mientras que el siguiente programa:
+
+`for i in range(2):`
+`    print("A")`
+`print ("B")`
+
+Imprime dos veces la letra A y un sola vez la letra B. La impresión de la letra B no está incluida en el lazo for.
+
+#### Variables
+
+
+
+
 
 
 
